@@ -1,0 +1,64 @@
+{
+  "weightLoss": {
+    "homeWorkout": [
+      "Warm-up: Jumping Jacks – 3 sets x 40 sec",
+      "Push-ups – 3 sets x 12 reps",
+      "Bodyweight Squats – 3 sets x 20 reps",
+      "Mountain Climbers – 3 sets x 30 sec",
+      "Plank – 3 sets x 45 sec",
+      "High Knees – 3 sets x 40 sec",
+      "Cool down: Stretching – 5 min"
+    ],
+    "gymWorkout": [
+      "Warm-up: Treadmill Jog – 5 min",
+      "Bench Press – 4 sets x 10 reps",
+      "Lat Pulldown – 4 sets x 12 reps",
+      "Leg Press – 4 sets x 15 reps",
+      "Cable Crunch – 3 sets x 15 reps",
+      "HIIT Cardio (Cycle/Row) – 15 min",
+      "Cool down: Stretching – 5 min"
+    ]
+  },
+
+  "weightGain": {
+    "homeWorkout": [
+      "Warm-up: Arm Circles + Jog in place – 3 min",
+      "Push-ups (Weighted if possible) – 4 sets x 12 reps",
+      "Bulgarian Split Squats – 4 sets x 12 reps each leg",
+      "Pull-ups/Resistance Band Rows – 4 sets x 8-10 reps",
+      "Dips (Chair Support) – 3 sets x 12 reps",
+      "Plank to Shoulder Tap – 3 sets x 30 sec",
+      "Cool down: Stretching – 5 min"
+    ],
+    "gymWorkout": [
+      "Warm-up: Rowing Machine – 5 min",
+      "Barbell Squats – 5 sets x 8 reps",
+      "Deadlift – 4 sets x 6 reps",
+      "Incline Dumbbell Press – 4 sets x 10 reps",
+      "Overhead Press – 4 sets x 12 reps",
+      "Barbell Curl + Tricep Pushdown (Superset) – 3 sets x 12 reps each",
+      "Cool down: Foam Rolling + Stretch – 5 min"
+    ]
+  },
+
+  "generalFitness": {
+    "homeWorkout": [
+      "Warm-up: Skipping Rope – 3 min",
+      "Push-ups – 3 sets x 15 reps",
+      "Lunges – 3 sets x 12 reps each leg",
+      "Glute Bridge – 3 sets x 15 reps",
+      "Plank – 3 sets x 1 min",
+      "Burpees – 3 sets x 12 reps",
+      "Cool down: Stretching – 5 min"
+    ],
+    "gymWorkout": [
+      "Warm-up: Cross Trainer – 5 min",
+      "Dumbbell Bench Press – 3 sets x 12 reps",
+      "Lat Pulldown – 3 sets x 12 reps",
+      "Leg Curl Machine – 3 sets x 15 reps",
+      "Shoulder Lateral Raises – 3 sets x 12 reps",
+      "Abs Circuit (Crunch, Leg Raise, Russian Twist) – 3 rounds",
+      "Cool down: Stretch + Foam Roll – 5 min"
+    ]
+  }
+}

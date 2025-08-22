@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balanced Nutrition Plan | Fitness Pulse</title>
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" crossorigin="anonymous"/>
+
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f5f5f5;
+      color: #222;
+    }
+    a {text-decoration: none; color: inherit;}
+
+    /* Header */
+    header.header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 15px 50px; background: #fff; position: fixed; width: 100%;
+      top: 0; left: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .logo {display:flex; align-items:center; font-size:20px; font-weight:700;}
+    .logo img {height:45px; margin-right:5px;}
+    .logo span {color:#f73471;}
+    nav.navbar {display:flex; gap:25px;}
+    nav.navbar a {font-weight:500; transition:color 0.3s;}
+    nav.navbar a:hover {color:#f73471;}
+    .icons .btn {
+      background:#f73471; color:#fff; padding:10px 20px; border-radius:5px;
+      font-weight:500; transition:background 0.3s;
+    }
+    .icons .btn:hover {background:#e02e5d;}
+    #menu-btn {display:none; font-size:24px; color:#f73471; cursor:pointer;}
+
+    /* Balanced Nutrition Section */
+    .balanced-section {
+      margin-top: 80px;
+      min-height: 100vh;
+      padding: 60px 20px;
+      background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+        url('./assets/images/balanced-bg.jpg') no-repeat center center/cover;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      color: #fff;
+    }
+    .balanced-section h1 {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      color: #4CAF50;
+      text-align: center;
+    }
+    .plan-table {
+      width: 90%;
+      max-width: 1000px;
+      border-collapse: collapse;
+      background: rgba(255,255,255,0.1);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    .plan-table th, .plan-table td {
+      border: 1px solid rgba(255,255,255,0.3);
+      padding: 15px;
+      text-align: left;
+    }
+    .plan-table th {
+      background: rgba(76,175,80,0.9);
+      color: #fff;
+      text-align: center;
+      font-size: 1.2rem;
+    }
+    .plan-table td {
+      color: #f1f1f1;
+      font-size: 1rem;
+    }
+    .highlight {
+      color: #4CAF50;
+      font-weight: bold;
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    /* Responsive */
+    @media(max-width:768px){
+      header.header {padding:15px 30px;}
+      nav.navbar{display:none;}
+      #menu-btn{display:block;}
+      .balanced-section h1{font-size:2rem;}
+      .plan-table td, .plan-table th {font-size:0.9rem;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="index.html" class="logo">
+      <img src="./assets/images/gym_logo-removebg-preview (1).png" alt="logo"> FITNESS <span>PULSE</span>
+    </a>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="Service.html">Services</a>
+      <a href="Dietplan.html">Diet Plans</a>
+      <a href="#">News</a>
+    </nav>
+    <div class="icons">
+      <a href="BecomeaMember.html" class="btn">BECOME A MEMBER</a>
+      <i id="menu-btn" class="fas fa-bars"></i>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <section class="balanced-section">
+    <h1>Balanced Nutrition Daily Plan</h1>
+    <table class="plan-table">
+      <tr>
+        <th>Time</th>
+        <th>Meal</th>
+        <th>Exercise</th>
+      </tr>
+      <tr>
+        <td><span class="highlight">6:30 AM</span></td>
+        <td>Warm water + 2 soaked walnuts</td>
+        <td>10 min light stretching</td>
+      </tr>
+      <tr>
+        <td><span class="highlight">8:00 AM</span></td>
+        <td>Oatmeal with fruits + 1 boiled egg</td>
+        <td>30 min brisk walk or cycling</td>
+      </tr>
+      <tr>
+        <td><span class="highlight">11:00 AM</span></td>
+        <td>Fruit bowl or smoothie</td>
+        <td>Short walk (10 mins)</td>
+      </tr>
+      <tr>
+        <td><span class="highlight">1:30 PM</span></td>
+        <td>Brown rice + dal + grilled chicken/paneer + salad</td>
+        <td>Rest / stretching</td>
+      </tr>
+      <tr>
+        <td><span class="highlight">4:00 PM</span></td>
+        <td>Green tea + handful of nuts</td>
+        <td>20 min yoga / meditation</td>
+      </tr>
+      <tr>
+        <td><span class="highlight">7:30 PM</span></td>
+        <td>Whole wheat roti + veggies + soup</td>
+        <td>Evening walk (20 mins)</td>
+      </tr>
+      <tr>
+        <td><span class="highlight">9:30 PM</span></td>
+        <td>Warm milk with turmeric or light salad</td>
+        <td>Relaxation & deep breathing</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Fitness Pulse. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

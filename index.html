@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Pulse - Complete Fitness and Diet Plan</title>
+
+  <!-- FontAwesome for menu icon -->
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" 
+        crossorigin="anonymous"/>
+
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      font-family: 'Poppins', Arial, sans-serif;
+      scroll-behavior: smooth;
+      background: #f5f5f5;
+      color: #222;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Header */
+    header.header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      background: #fff;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .header .logo {
+      display: flex;
+      align-items: center;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .header .logo img {
+      height: 45px;
+      margin-right: 5px;
+    }
+
+    .header .logo span {
+      color: #f73471;
+      font-weight: bold;
+    }
+
+    nav.navbar {
+      display: flex;
+      gap: 25px;
+    }
+
+    nav.navbar a {
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav.navbar a:hover {
+      color: #f73471;
+    }
+
+    .icons .btn {
+      background: #f73471;
+      padding: 10px 20px;
+      color: #fff;
+      border-radius: 5px;
+      font-weight: 500;
+      transition: background 0.3s;
+    }
+
+    .icons .btn:hover {
+      background: #e02e5d;
+    }
+
+    #menu-btn {
+      display: none;
+      font-size: 24px;
+      cursor: pointer;
+      color: #f73471;
+    }
+
+    /* Hero Section */
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                  url('./assets/images/body.jpg') no-repeat center center/cover;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    main .content h3 {
+      font-size: 3rem;
+      color: #fff;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+    }
+
+    main .content p {
+      font-size: 1.2rem;
+      color: #f5f5f5;
+      margin-bottom: 30px;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+    }
+
+    main .content .btn {
+      margin: 10px;
+      padding: 12px 25px;
+      font-size: 1rem;
+      font-weight: 500;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: all 0.3s ease;
+      display: inline-block;
+    }
+
+    /* Get Started Button */
+    main .content .btn.get-started {
+      background: #f73471;
+      color: #fff;
+    }
+
+    main .content .btn.get-started:hover {
+      background: #fff;
+      color: #f73471;
+    }
+
+    /* Download Button */
+    main .content .btn.download {
+      background: #fff;
+      color: #f73471;
+    }
+
+    main .content .btn.download:hover {
+      background: #f73471;
+      color: #fff;
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      header.header {
+        padding: 15px 30px;
+      }
+      nav.navbar {
+        gap: 15px;
+      }
+      main .content h3 {
+        font-size: 2.2rem;
+      }
+      main .content p {
+        font-size: 1rem;
+      }
+      main .content .btn {
+        padding: 10px 20px;
+        font-size: 0.95rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      nav.navbar {
+        display: none;
+      }
+      #menu-btn {
+        display: block;
+      }
+      main {
+        padding: 0 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="index.html" class="logo">
+      <img src="./assets/images/gym_logo-removebg-preview (1).png" alt="Fitness Pulse Logo"> FITNESS <span>  PULSE</span>
+    </a>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="Service.html">Services</a>
+      <a href="Dietplan.html">Diet Plans</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="icons">
+      <a href="BecomeaMember.html" class="btn">BECOME A MEMBER</a>
+      <i id="menu-btn" class="fas fa-bars"></i>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <div class="content">
+      <h3>Join Fitness Pulse Today</h3>
+      <p>"Transform Your Body, Elevate Your Mind—Unlock Your Full Potential With Fitness Pulse!"</p>
+      <a href="getstarted.html" class="btn get-started">Get Started</a>
+      <a href="#" class="btn download">Download</a>
+    </div>
+  </main>
+
+</body>
+</html>

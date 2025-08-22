@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Pulse - Diet Plans</title>
+
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" crossorigin="anonymous"/>
+
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f5f5f5;
+      color: #222;
+    }
+    a {text-decoration: none; color: inherit;}
+
+    /* Header */
+    header.header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 15px 50px; background: #fff; position: fixed; width: 100%;
+      top: 0; left: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .logo {display:flex; align-items:center; font-size:20px; font-weight:700;}
+    .logo img {height:45px; margin-right:5px;}
+    .logo span {color:#f73471;}
+    nav.navbar {display:flex; gap:25px;}
+    nav.navbar a {font-weight:500; transition:color 0.3s;}
+    nav.navbar a:hover {color:#f73471;}
+    .icons .btn {
+      background:#f73471; color:#fff; padding:10px 20px; border-radius:5px;
+      font-weight:500; transition:background 0.3s;
+    }
+    .icons .btn:hover {background:#e02e5d;}
+    #menu-btn {display:none; font-size:24px; color:#f73471; cursor:pointer;}
+
+    /* Hero Section */
+    .hero {
+      margin-top:80px;
+      height: 60vh;
+      background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+        url('./assets/images/diet-banner.jpg') center/cover no-repeat;
+      display:flex; align-items:center; justify-content:center; text-align:center;
+      color:#fff; padding:20px;
+    }
+    .hero h1 {font-size:3rem; margin-bottom:15px;}
+    .hero p {font-size:1.2rem;}
+
+    /* Diet Plans Section */
+    .plans {
+      padding:60px 80px;
+      background:#fff;
+    }
+    .plans h2 {
+      text-align:center;
+      font-size:2.5rem;
+      margin-bottom:50px;
+      color:#f73471;
+    }
+    .plan-container {
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+      gap:30px;
+    }
+    .plan {
+      background:#fafafa;
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .plan:hover {transform:translateY(-10px);}
+    .plan img {width:100%; height:220px; object-fit:cover;}
+    .plan .content {
+      padding:20px;
+    }
+    .plan h3 {color:#f73471; margin-bottom:10px;}
+    .plan p {font-size:0.95rem; line-height:1.6; margin-bottom:15px;}
+    .plan .btn {
+      display:inline-block;
+      background:#f73471; color:#fff;
+      padding:10px 20px; border-radius:5px;
+      font-size:0.9rem; font-weight:500;
+      transition: background 0.3s;
+    }
+    .plan .btn:hover {background:#e02e5d;}
+
+    /* CTA Section */
+    .cta {
+      text-align:center;
+      padding:60px 20px;
+      background:#f73471;
+      color:#fff;
+    }
+    .cta h2 {font-size:2rem; margin-bottom:15px;}
+    .cta p {margin-bottom:20px;}
+    .cta .btn {
+      background:#fff; color:#f73471;
+      padding:12px 25px; border-radius:5px; font-weight:600;
+    }
+    .cta .btn:hover {background:#e02e5d; color:#fff;}
+
+    /* Responsive */
+    @media(max-width:768px){
+      header.header {padding:15px 30px;}
+      nav.navbar{display:none;}
+      #menu-btn{display:block;}
+      .hero h1{font-size:2rem;}
+      .plans{padding:40px 20px;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="index.html" class="logo">
+      <img src="./assets/images/gym_logo-removebg-preview (1).png" alt="logo"> FITNESS <span>PULSE</span>
+    </a>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="Service.html">Services</a>
+      <a href="Dietplan.html">Diet Plans</a>
+      <a href="#">News</a>
+    </nav>
+    <div class="icons">
+      <a href="BecomeaMember.html" class="btn">BECOME A MEMBER</a>
+      <i id="menu-btn" class="fas fa-bars"></i>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div>
+      <h1>Our Diet Plans</h1>
+      <p>Fuel your body with the right nutrition tailored for your fitness journey</p>
+    </div>
+  </section>
+
+  
+  <!-- Diet Plans Section -->
+  <section class="plans">
+    <h2>Choose Your Perfect Plan</h2>
+    <div class="plan-container">
+      
+    <!-- Weight Loss Plan -->
+<div class="plan">
+  <img src="./assets/images/weightloss.jpg" alt="Weight Loss">
+  <div class="content">
+    <h3>Weight Loss Diet</h3>
+    <p>A calorie-deficit plan rich in fiber, lean protein, and healthy fats to help you shed extra weight without losing energy.</p>
+    <a href="weightloss.html" class="btn">Get Plan</a>
+  </div>
+</div>
+
+<!-- Muscle Gain Plan -->
+<div class="plan">
+  <img src="./assets/images/imgnutrition.jpg" alt="Muscle Gain">
+  <div class="content">
+    <h3>Muscle Gain Diet</h3>
+    <p>High-protein meals with balanced carbs and good fats designed to support muscle growth and strength training.</p>
+    <a href="muscle.html" class="btn">Get Plan</a>
+  </div>
+</div>
+
+<!-- Balanced Diet -->
+<div class="plan">
+  <img src="./assets/images/health.jpg" alt="Balanced Diet">
+  <div class="content">
+    <h3>Balanced Nutrition</h3>
+    <p>A wholesome plan ensuring daily nutrients intake for overall health, energy, and long-term fitness goals.</p>
+    <a href="balanced.html" class="btn">Get Plan</a>
+  </div>
+</div>

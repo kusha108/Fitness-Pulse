@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Started - Fitness Pulse</title>
+
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" crossorigin="anonymous"/>
+
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      background:#111;
+    }
+    a {text-decoration: none; color: inherit;}
+
+    /* Header */
+    header.header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 15px 50px; background: #fff; position: fixed; width: 100%;
+      top: 0; left: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .logo {display:flex; align-items:center; font-size:20px; font-weight:700; color:#111;}
+    .logo img {height:45px; margin-right:5px;}
+    .logo span {color:#f73471;}
+    nav.navbar {display:flex; gap:25px;}
+    nav.navbar a {font-weight:500; color:#111; transition:color 0.3s;}
+    nav.navbar a:hover {color:#f73471;}
+    .icons .btn {
+      background:#f73471; color:#fff; padding:10px 20px; border-radius:5px;
+      font-weight:500; transition:background 0.3s;
+    }
+    .icons .btn:hover {background:#e02e5d;}
+    #menu-btn {display:none; font-size:24px; color:#f73471; cursor:pointer;}
+
+    /* Hero Section */
+    .get-started-hero {
+      margin-top:80px; 
+      height: 50vh; 
+      background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+        url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b') center/cover no-repeat;
+      display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;
+      padding:20px;
+    }
+    .get-started-hero h1 {font-size:3rem; margin-bottom:15px; color:#f73471;}
+    .get-started-hero p {font-size:1.2rem; max-width:700px;}
+
+    /* Form Section */
+    .get-started-form {
+      margin: -40px auto 60px auto;
+      background: rgba(255,255,255,0.1);
+      padding: 40px;
+      border-radius: 12px;
+      width: 90%;
+      max-width: 700px;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    }
+    .get-started-form h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #f73471;
+    }
+    .form-group {margin-bottom: 15px;}
+    .form-group label {display:block; margin-bottom:5px; font-weight:600;}
+    .form-group input, .form-group select {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      font-size: 1rem;
+    }
+    .form-btn {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .form-btn button {
+      background:#f73471;
+      color:#fff;
+      padding:12px 30px;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:1.1rem;
+      transition:0.3s;
+    }
+    .form-btn button:hover {background:#e02e5d;}
+
+    /* Plan Result */
+    .plan-result {
+      margin-top: 30px;
+      text-align: center;
+      color: #fff;
+    }
+    .plan-result img {
+      margin-top: 20px;
+      max-width: 100%;
+      border-radius: 10px;
+    }
+    .plan-result ul {text-align:left; display:inline-block; margin-top:10px;}
+
+    /* Footer */
+    footer.footer {
+      background:#fff;
+      text-align:center;
+      padding:15px;
+      font-size:0.9rem;
+      color:#333;
+    }
+
+    /* Responsive */
+    @media(max-width:768px){
+      header.header {padding:15px 30px;}
+      nav.navbar{display:none;}
+      #menu-btn{display:block;}
+      .get-started-hero h1{font-size:2rem;}
+      .get-started-form{padding:20px;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="index.html" class="logo">
+      <img src="./assets/images/gym_logo-removebg-preview (1).png" alt="logo"> FITNESS <span>PULSE</span>
+    </a>
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="Service.html">Services</a>
+      <a href="Dietplan.html">Diet Plans</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="icons">
+      <a href="BecomeaMember.html" class="btn">BECOME A MEMBER</a>
+      <i id="menu-btn" class="fas fa-bars"></i>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="get-started-hero">
+    <h1>Start Your Fitness Journey</h1>
+    <p>Fill in your details below and receive a personalized workout & diet plan tailored to your goals.</p>
+  </section>
+
+  <!-- Form Section -->
+  <section class="get-started-form">
+    <h2>Get Your Plan</h2>
+    <form id="planForm">
+      <div class="form-group">
+        <label for="gender">Gender</label>
+        <select id="gender" name="gender" required>
+          <option value="">-- Select Gender --</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" required>
+      </div>
+
+      <div class="form-group">
+        <label for="height">Height (cm)</label>
+        <input type="number" id="height" name="height" required>
+      </div>
+
+      <div class="form-group">
+        <label for="weight">Weight (kg)</label>
+        <input type="number" id="weight" name="weight" required>
+      </div>
+
+      <div class="form-group">
+        <label for="goal">Goal</label>
+        <select id="goal" name="goal" required>
+          <option value="">-- Select Goal --</option>
+          <option value="weightloss">Weight Loss</option>
+          <option value="weightgain">Weight Gain</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="exerciseMode">Exercise Mode</label>
+        <select id="exerciseMode" name="exerciseMode" required>
+          <option value="">-- Select Mode --</option>
+          <option value="home">Home</option>
+          <option value="gym">Gym</option>
+        </select>
+      </div>
+
+      <div class="form-btn">
+        <button type="submit">Get Plan</button>
+      </div>
+    </form>
+
+    <div class="plan-result" id="planResult"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Fitness Pulse. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Script -->
+  <script>
+     document.getElementById("planForm").addEventListener("submit", async function (e) {
+      e.preventDefault();
+
+      const gender = document.getElementById("gender").value;
+      const age = document.getElementById("age").value;
+      const height = document.getElementById("height").value;
+      const weight = document.getElementById("weight").value;
+      const exerciseMode = document.getElementById("exerciseMode").value;
+      const goal = document.getElementById("goal").value;
+
+      try {
+          const response = await fetch("http://localhost:3000/getExercisePlan", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ gender, age, height, weight, exerciseMode, goal })
+          });
+
+          if (!response.ok) throw new Error("Server error");
+
+          const data = await response.json();
+
+          document.getElementById("planResult").innerHTML = `
+              <h3>${data.planDescription}</h3>
+              <img src="${data.planImage}" alt="Plan Image" style="max-width:250px; margin:10px 0;" />
+              <ul>
+                ${data.fullPlan.map(p => `<li>${p.time}: ${p.activity}${p.diet ? " | Diet: "+p.diet : ""}</li>`).join("")}
+              </ul>
+          `;
+      } catch (err) {
+          console.error(err);
+          document.getElementById("planResult").innerHTML = `<p style="color:red;">Failed to fetch plan. Try again.</p>`;
+      }
+  });
+  </script>
+
+</body>
+</html>
